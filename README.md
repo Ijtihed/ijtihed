@@ -24,17 +24,18 @@ Grad Student in Math + CS @ [Aalto](https://www.aalto.fi).
 <details>
 <summary><b>Best merged PRs</b></summary>
 
+- [numpy/numpy](https://github.com/numpy/numpy/pull/31150) - Fixed `matvec` / `vecmat` in-place aliasing correctness bug (C/Python)
+- [scipy/scipy](https://github.com/scipy/scipy/pull/25267) - Fixed `signal.hilbert2` Nyquist-bin correctness for even axes (Python)
+- [llvm/llvm-project](https://github.com/llvm/llvm-project/pull/247219) - Respected input denormal mode when folding `ldexp` in InstCombine (C++)
+- [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow/pull/121394) - Normalized non-native NumPy byte order in tensor conversion (Python)
 - [opencv/opencv](https://github.com/opencv/opencv/pull/29346) - Removed FLANN heap-pool lock contention; ~1.7× faster 8-thread matching (C++)
 - [nodejs/node](https://github.com/nodejs/node/pull/64022) - Fixed `util.inspect` OOM in color stack formatting (JavaScript/C++)
-- [numpy/numpy](https://github.com/numpy/numpy/pull/31150) - Fixed `matvec` / `vecmat` in-place aliasing correctness bug (C/Python)
-- [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow/pull/121394) - Normalized non-native NumPy byte order in tensor conversion (Python)
-- [godotengine/godot](https://github.com/godotengine/godot/pull/119872) - Fixed Polygon2D stale-AABB culling after vertex edits (C++)
-- [scipy/scipy](https://github.com/scipy/scipy/pull/25267) - Fixed `signal.hilbert2` Nyquist-bin correctness for even axes (Python)
 - [docker/compose](https://github.com/docker/compose/pull/13848) - Honored `env_file.required:false` for missing env files during publish (Go)
+- [godotengine/godot](https://github.com/godotengine/godot/pull/119872) - Fixed Polygon2D stale-AABB culling after vertex edits (C++)
 - [ipython/ipython](https://github.com/ipython/ipython/pull/15223) - Fixed quote-aware `%run` glob expansion (Python)
+- [Kuberwastaken/claurst](https://github.com/Kuberwastaken/claurst/pull/189) - Fixed bash tool hangs from detached child processes (Rust)
 - [Unity-Technologies/UnityDataTools](https://github.com/Unity-Technologies/UnityDataTools/pull/63) - Added type filtering to Unity asset dump tooling (C#)
 - [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman/pull/527) - Added per-agent model overrides for cavecrew agents (TypeScript)
-- [Kuberwastaken/claurst](https://github.com/Kuberwastaken/claurst/pull/189) - Fixed bash tool hangs from detached child processes (Rust)
 
 </details>
 
@@ -70,5 +71,5 @@ Grad Student in Math + CS @ [Aalto](https://www.aalto.fi).
 **contributed to**
 
 <!-- CONTRIB_REPOS_START -->
-[`tensorflow/tensorflow`](https://github.com/tensorflow/tensorflow/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 201.9k [`nodejs/node`](https://github.com/nodejs/node/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 124k [`JuliusBrussee/caveman`](https://github.com/JuliusBrussee/caveman/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 123.8k [`godotengine/godot`](https://github.com/godotengine/godot/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 121.2k [`opencv/opencv`](https://github.com/opencv/opencv/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 91.8k [`docker/compose`](https://github.com/docker/compose/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 39.1k [`numpy/numpy`](https://github.com/numpy/numpy/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 33.6k [`microsoft/typescript-go`](https://github.com/microsoft/typescript-go/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 26.1k [`lichess-org/lila`](https://github.com/lichess-org/lila/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 19k [`ipython/ipython`](https://github.com/ipython/ipython/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 16.8k [`ArduPilot/ardupilot`](https://github.com/ArduPilot/ardupilot/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 16.5k [`scipy/scipy`](https://github.com/scipy/scipy/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 15.3k [`Kuberwastaken/claurst`](https://github.com/Kuberwastaken/claurst/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 10.4k [`godotengine/godot-cpp`](https://github.com/godotengine/godot-cpp/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 2.8k [`Unity-Technologies/UnityDataTools`](https://github.com/Unity-Technologies/UnityDataTools/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 843 [`official-stockfish/fishtest`](https://github.com/official-stockfish/fishtest/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 365
+[`numpy/numpy`](https://github.com/numpy/numpy/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 33.6k [`scipy/scipy`](https://github.com/scipy/scipy/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 15.3k [`llvm/llvm-project`](https://github.com/llvm/llvm-project/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 41.7k [`tensorflow/tensorflow`](https://github.com/tensorflow/tensorflow/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 201.9k [`opencv/opencv`](https://github.com/opencv/opencv/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 91.8k [`nodejs/node`](https://github.com/nodejs/node/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 124k [`docker/compose`](https://github.com/docker/compose/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 39.1k [`godotengine/godot`](https://github.com/godotengine/godot/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 121.2k [`ipython/ipython`](https://github.com/ipython/ipython/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 16.8k [`ArduPilot/ardupilot`](https://github.com/ArduPilot/ardupilot/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 16.5k [`microsoft/typescript-go`](https://github.com/microsoft/typescript-go/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 26.1k [`godotengine/godot-cpp`](https://github.com/godotengine/godot-cpp/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 2.8k [`Kuberwastaken/claurst`](https://github.com/Kuberwastaken/claurst/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 10.4k [`official-stockfish/fishtest`](https://github.com/official-stockfish/fishtest/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 365 [`Unity-Technologies/UnityDataTools`](https://github.com/Unity-Technologies/UnityDataTools/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 843 [`JuliusBrussee/caveman`](https://github.com/JuliusBrussee/caveman/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 123.8k [`lichess-org/lila`](https://github.com/lichess-org/lila/pulls?q=is%3Apr+author%3AIjtihed) ⭐ 19k
 <!-- CONTRIB_REPOS_END -->

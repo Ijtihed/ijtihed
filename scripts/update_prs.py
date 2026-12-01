@@ -92,6 +92,34 @@ def format_stars(n):
 
 MIN_STARS = 100  # only surface contributions to repos with at least this many stars
 
+# Display order, matching the Open Source list on ijtihed.com.
+# Repos not listed here go after these, sorted by stars.
+PRIORITY = [
+    "numpy/numpy",
+    "scipy/scipy",
+    "llvm/llvm-project",
+    "tensorflow/tensorflow",
+    "opencv/opencv",
+    "nodejs/node",
+    "docker/compose",
+    "godotengine/godot",
+    "ipython/ipython",
+    "ArduPilot/ardupilot",
+    "microsoft/typescript-go",
+    "godotengine/godot-cpp",
+    "Kuberwastaken/claurst",
+    "official-stockfish/fishtest",
+    "Unity-Technologies/UnityDataTools",
+    "JuliusBrussee/caveman",
+    "lichess-org/lila",
+]
+PRIORITY_INDEX = {r.lower(): i for i, r in enumerate(PRIORITY)}
+
+
+def sort_key(item):
+    repo, stars = item
+    return (PRIORITY_INDEX.get(repo.lower(), len(PRIORITY)), -stars)
+
 
 def build_contributor_repos(all_prs):
     seen = []
@@ -105,7 +133,7 @@ def build_contributor_repos(all_prs):
     repos_with_stars = [(r, s) for r, s in repos_with_stars if s >= MIN_STARS]
     if not repos_with_stars:
         return "_no external contributions yet_"
-    repos_with_stars.sort(key=lambda x: x[1], reverse=True)
+    repos_with_stars.sort(key=sort_key)
     return " ".join(
         f"[`{r}`](https://github.com/{r}/pulls?q=is%3Apr+author%3A{USERNAME}) ⭐ {format_stars(s)}"
         for r, s in repos_with_stars
