@@ -2,7 +2,7 @@
 
 I like systems and big numbers :)
 
-Grad Student in Math + CS @ [Aalto](https://www.aalto.fi). Visiting Research Student at [Cambridge ](https://www.cam.ac.uk/).
+Grad Student in Math + CS @ [Aalto](https://www.aalto.fi). Visiting Research Student at [Cambridge](https://www.cam.ac.uk/).
 
 ## Public Projects 
 
